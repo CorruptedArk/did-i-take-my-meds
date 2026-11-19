@@ -61,7 +61,7 @@
     <string name="medication_details">Medicindetaljer</string>
     <string name="edit_medication">Redigera medicin</string>
     <string name="about">Om</string>
-    <string name="app_description"/>
+    <string name="app_description">v%1$s av Noah Stanford (aka CorruptedArk)\n\nTog jag mina mediciner? är en FOSS app för att hålla koll på mediciner\nTog jag mina mediciner? är designad för att bidra till att förhindra att en användare hoppar över doser och/eller överdoserar\nCopyright © 2021 Noah Stanford noahstandingford@gmail.com\n\nTog jag mina mediciner? är fri programvara: Du får vidaredistribuera den och/eller modifiera den enligt villkoren i GNU General Public licensen, såsom den publicerats av Free Software Foundation – antingen version 3 av licensen eller (om du så önskar) någon senare version.\n\nTog jag mina mediciner? distribueras i hopp om att den ska vara till nytta, men UTAN NÅGON SOM HELST GARANTI; inte ens en underförstådd garanti om SÄLJBARHET eller LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL. Se GNU General Public licensen för ytterligare detaljer.\n\nDu bör ha fått en kopia av GNU General Public licensen tillsammans med detta program. Om inte, se https://www.gnu.org/licenses.</string>
     <string name="support_me_on_liberapay">Stöd mig på Liberapay</string>
     <string name="view_the_project_on_github">Se projektet på GitHub</string>
     <string name="github_link" translatable="false">https://github.com/CorruptedArk/did-i-take-my-meds</string>
